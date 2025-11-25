@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="466.0" prefWidth="430.0"
+	style="-fx-background-color: #2b2b2b;"
+	xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="application.ProductivityController">
+
+	<children>
+
+		<ScrollPane fitToWidth="true" prefHeight="466.0"
+			prefWidth="430.0" style="-fx-background-color: #2b2b2b;"
+			pannable="true">
+
+			<content>
+
+				<VBox spacing="20" prefWidth="430.0"
+					style="-fx-background-color: #2b2b2b;">
+
+					<padding>
+						<Insets top="20" right="20" bottom="20" left="20" />
+					</padding>
+
+					<Label text="Productividad" textFill="WHITE">
+						<font>
+							<Font size="26.0" />
+						</font>
+					</Label>
+
+					<!-- Estadísticas globales -->
+					<VBox spacing="10"
+						style="-fx-background-color: #333333; -fx-background-radius: 8;">
+
+						<padding>
+							<Insets top="15" right="15" bottom="15" left="15" />
+						</padding>
+
+						<Label text="Estadísticas Globales" textFill="WHITE">
+							<font>
+								<Font size="20.0" />
+							</font>
+						</Label>
+
+						<HBox spacing="15">
+							<Label text="Total tareas:" textFill="#c0c0c0" />
+							<Label fx:id="totalTasksLabel" text="0" textFill="WHITE" />
+						</HBox>
+
+						<HBox spacing="15">
+							<Label text="Completadas:" textFill="#c0c0c0" />
+							<Label fx:id="completedTasksLabel" text="0"
+								textFill="WHITE" />
+						</HBox>
+
+						<HBox spacing="15">
+							<Label text="Pendientes:" textFill="#c0c0c0" />
+							<Label fx:id="pendingTasksLabel" text="0" textFill="WHITE" />
+						</HBox>
+
+						<HBox spacing="15">
+							<Label text="Productividad global:" textFill="#c0c0c0" />
+							<Label fx:id="globalProductivityLabel" text="0%"
+								textFill="WHITE" />
+						</HBox>
+
+					</VBox>
+
+					<!-- POR CURSO -->
+					<VBox spacing="10"
+						style="-fx-background-color: #333333; -fx-background-radius: 8;">
+
+						<padding>
+							<Insets top="15" right="15" bottom="15" left="15" />
+						</padding>
+
+						<Label text="Por Curso" textFill="WHITE">
+							<font>
+								<Font size="20.0" />
+							</font>
+						</Label>
+
+						<VBox fx:id="coursesStatsBox" spacing="10" />
+
+					</VBox>
+
+				</VBox>
+
+			</content>
+
+		</ScrollPane>
+
+	</children>
+
+</AnchorPane>

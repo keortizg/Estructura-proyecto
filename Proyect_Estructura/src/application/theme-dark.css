@@ -1,0 +1,16 @@
+.root {
+    -fx-base: #2B2B2B;
+    -fx-background-color: #2B2B2B;
+    -fx-text-fill: white;
+}
+
+/* Color principal dinámico (lo reemplazaremos desde código) */
+:root {
+    --primary: #BE1313;
+}
+
+.accent {
+    -fx-background-color: var(--primary);
+    -fx-border-color: var(--primary);
+    -fx-text-fill: var(--primary);
+}

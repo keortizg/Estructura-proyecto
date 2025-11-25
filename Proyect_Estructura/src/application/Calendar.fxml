@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="476.0" prefWidth="430.0" style="-fx-background-color: -background;" stylesheets="@application.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.CalendarController">
+
+   <children>
+      <VBox prefHeight="476.0" prefWidth="436.0">
+
+         <!-- HEADER -->
+         <children>
+            <HBox prefHeight="60.0" prefWidth="430.0">
+               <children>
+                  <Pane fx:id="prevMonth" prefHeight="60.0" prefWidth="60.0" style="-fx-background-color: -primary;">
+                     <HBox.margin><Insets bottom="3" left="3" right="3" top="3" /></HBox.margin>
+                     <children>
+                        <SVGPath content="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12l4.58-4.59z" fill="WHITE" layoutX="15.0" layoutY="15.0" scaleX="3.5" scaleY="3.5" />
+                     </children>
+                  </Pane>
+
+                  <Pane prefHeight="60.0" prefWidth="310.0" style="-fx-background-color: -primary;">
+                     <HBox.margin><Insets bottom="3" left="3" right="3" top="3" /></HBox.margin>
+                     <children>
+                        <Label fx:id="monthLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="-1.0" layoutY="6.0" prefHeight="43.0" prefWidth="306.0" text="Mes" textFill="WHITE">
+                           <font><Font name="System Bold" size="29" /></font>
+                        </Label>
+                     </children>
+                  </Pane>
+
+                  <Pane fx:id="nextMonth" prefHeight="60.0" prefWidth="60.0" style="-fx-background-color: -primary;">
+                     <HBox.margin><Insets bottom="3" left="3" right="3" top="3" /></HBox.margin>
+                     <children>
+                        <SVGPath content="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12l-4.58 4.59z" fill="WHITE" layoutX="15.0" layoutY="15.0" scaleX="3.5" scaleY="3.5" />
+                     </children>
+                  </Pane>
+
+               </children>
+            </HBox>
+
+            <!-- CALENDAR GRID -->
+            <GridPane fx:id="calendarGrid" prefHeight="416.0" prefWidth="430.0">
+
+               <columnConstraints>
+                  <ColumnConstraints percentWidth="14.28" />
+                  <ColumnConstraints percentWidth="14.28" />
+                  <ColumnConstraints percentWidth="14.28" />
+                  <ColumnConstraints percentWidth="14.28" />
+                  <ColumnConstraints percentWidth="14.28" />
+                  <ColumnConstraints percentWidth="14.28" />
+                  <ColumnConstraints percentWidth="14.28" />
+               </columnConstraints>
+
+               <rowConstraints>
+                  <RowConstraints percentHeight="10.0" /> <!-- días de la semana -->
+                  <RowConstraints percentHeight="15.0" />
+                  <RowConstraints percentHeight="15.0" />
+                  <RowConstraints percentHeight="15.0" />
+                  <RowConstraints percentHeight="15.0" />
+                  <RowConstraints percentHeight="15.0" />
+                  <RowConstraints percentHeight="15.0" />
+               </rowConstraints>
+
+            </GridPane>
+
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

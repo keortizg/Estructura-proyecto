@@ -1,0 +1,284 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+.root {
+    -primary: #BE1313;
+    -button-bg: #212121;
+    -button-hover: #2B2B2B;
+    -text-muted: #808080;
+    -background: #2B2B2B;
+    -footer-bg: #212121;
+    -text-color: #FFFFFF;
+}
+
+/* Fondo */
+.BackBox {
+    -fx-background-color: -background;
+}
+
+/* Header */
+.Header {
+    -fx-background-color: -primary;
+    -fx-border-color: -primary;
+}
+
+/* Footer */
+.Footer {
+    -fx-background-color: -footer-bg;
+    -fx-border-color: -footer-bg;
+}
+
+/* Botones */
+Button {
+    -fx-background-color: -button-bg;
+    -fx-border-color: -button-bg;
+}
+
+Button .icon {
+    -fx-fill: -text-muted;
+}
+
+Button .btnText {
+    -fx-text-fill: -text-muted;
+}
+
+/* Hover */
+Button:hover {
+    -fx-background-color: -button-hover;
+    -fx-border-color: -button-hover;
+}
+
+Button:hover .icon {
+    -fx-fill: -primary;
+}
+
+Button:hover .btnText {
+    -fx-text-fill: -primary;
+}
+
+Button.active .icon {
+    -fx-fill: -primary;
+}
+
+Button.active .btnText {
+    -fx-text-fill: -primary;
+}
+.combo-box {
+    -fx-background-color: -background;
+    -fx-border-color: -background;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 0;
+    -fx-font-size: 16px;        /* TAMAÑO DE FUENTE */
+    -fx-text-fill: -text-color;
+}
+.combo-box-base:focused{
+	-fx-background-color: -background;
+    -fx-border-color: -background;
+}
+.combo-box-base .text {
+    -fx-fill: -text-color;
+}
+.combo-box-base:focused .text {
+    -fx-fill: -text-color;
+}
+/* Fondo del popup (lista desplegable) */
+.combo-box-popup .list-view {
+    -fx-background-color: -background;
+    -fx-border-color: -background;
+}
+
+/* Celdas de la lista */
+.combo-box-popup .list-cell {
+    -fx-background-color: -background;
+    -fx-text-fill: -text-color;
+    -fx-padding: 2;
+}
+
+/* Hover de los elementos */
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: -background;
+}
+
+/* Elemento seleccionado */
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: -primary;
+    -fx-text-fill: -text-color;
+}
+
+.text-field{
+	-fx-background-color: -background;
+	-fx-text-fill: -text-color;
+}
+.text-area{
+	-fx-background-color: -background;
+	-fx-text-fill: -text-color;
+}
+/*scroll*/
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+/*ventana de alerta */
+.custom-alert {
+    -fx-background-color: -background;
+}
+
+.custom-alert .label {
+    -fx-text-fill: -text-color;
+    -fx-font-size: 16px;
+}
+
+.custom-alert .header-panel {
+    -fx-background-color: -primary;
+}
+
+.custom-alert .button {
+    -fx-background-color: -button-bg;
+    -fx-text-fill: -text-color;
+}
+
+.custom-alert .button:hover {
+    -fx-background-color: -primary;
+}
+
+.date-picker .text-field {
+    -fx-control-inner-background: -background;
+    -fx-text-fill: -text-color;
+    -fx-prompt-text-fill: -text-muted;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: -background;
+    -fx-background-radius: 5;
+}
+
+.date-picker .arrow-button .arrow {
+    -fx-background-color: -text-color;
+}
+
+.date-picker-popup {
+    -fx-background-color: -background;
+    -fx-border-color: -primary;
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: -background;
+}
+
+.date-picker-popup .day-cell {
+    -fx-text-fill: -text-color;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: -primary;
+}
+
+.date-picker-popup .day-cell:selected {
+    -fx-background-color: -primary;
+}
+.date-picker-popup > .calendar-pane {
+    -fx-background-color: -primary;
+}
+
+.date-picker-popup .month-year-pane,
+.date-picker-popup .calendar-grid {
+    -fx-background-color: -primary;
+}
+
+.date-picker-popup .day-cell {
+    -fx-background-color: -primary;
+    -fx-text-fill: -text-color;
+}
+
+.date-picker-popup .day-cell:selected {
+    -fx-background-color: #27d639 !important;
+    -fx-text-fill: black;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: -text-color;
+}
+
+.date-picker-popup .spinner > .button {
+    -fx-background-color: -primary;
+}
+
+.date-picker-popup .month-label,
+.date-picker-popup .year-label {
+    -fx-text-fill: -text-color;
+}
+.calendar-header {
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+    -fx-padding: 6;
+}
+.calendar-cell {
+    -fx-background-color: -primary;
+    -fx-background-radius: 8;
+    -fx-padding: 4;
+    -fx-min-height: 60;
+    -fx-pref-height: 60;
+    -fx-max-height: 60;
+}
+
+.day-number {
+    -fx-font-size: 12px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Tareas dentro del calendario */
+.task-label {
+    -fx-font-size: 9px;
+    -fx-text-fill: white;
+    -fx-opacity: 0.9;
+    -fx-text-overrun: ellipsis;
+}
+
+/* estados */
+.task-done {
+    -fx-text-fill: #a5ff9d;
+}
+
+.task-pending {
+    -fx-text-fill: #ffe9a1;
+}
+.calendar-cell:hover {
+    -fx-background-color: derive(-primary, 20%);
+}
+/* --- Tarjeta de productividad --- */
+.productivity-card {
+    -fx-background-color: #3b3b3b;
+    -fx-background-radius: 10;
+    -fx-padding: 12;
+    -fx-spacing: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 2);
+}
+
+/* --- Título del curso --- */
+.productivity-title {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 0 6 0;
+}
+
+/* --- Texto dentro de la tarjeta --- */
+.productivity-card > Label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 14px;
+}
+
+/* --- Hover de tarjeta --- */
+.productivity-card:hover {
+    -fx-background-color: #464646;
+    -fx-cursor: hand;
+}
+/*white back #f6f6f6 */

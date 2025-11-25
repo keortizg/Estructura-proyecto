@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:id="CCard" maxHeight="-Infinity" maxWidth="-Infinity"
+	minHeight="-Infinity" minWidth="-Infinity" prefHeight="130.0"
+	prefWidth="190.0"
+	style="-fx-border-color: #BE1313; -fx-border-radius: 10; -fx-border-width: 5;"
+	xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="application.CourseCardController">
+	<children>
+		<Label fx:id="nameCourse" alignment="CENTER" prefHeight="17.0"
+			prefWidth="165.0" text="Titulo Curso" textAlignment="CENTER"
+			textFill="#be1313">
+			<font>
+				<Font name="System Bold" size="20.0" />
+			</font>
+		</Label>
+		<HBox prefHeight="100.0" prefWidth="200.0">
+			<children>
+				<VBox prefHeight="200.0" prefWidth="100.0">
+					<children>
+						<Label fx:id="ratingCourse" alignment="CENTER"
+							prefHeight="58.0" prefWidth="92.0" text="0.0"
+							textAlignment="CENTER" textFill="#be1313">
+							<font>
+								<Font name="System Bold" size="40.0" />
+							</font>
+						</Label>
+						<Label alignment="CENTER" prefHeight="50.0" prefWidth="85.0"
+							text="Progreso" textAlignment="CENTER" textFill="#be1313">
+							<font>
+								<Font name="System Bold" size="16.0" />
+							</font>
+						</Label>
+					</children>
+				</VBox>
+				<Line endX="-100.0" endY="75.0" startX="-100.0"
+					stroke="#be1313" strokeWidth="2.0" />
+				<VBox layoutX="10.0" layoutY="10.0" prefHeight="200.0"
+					prefWidth="100.0">
+					<children>
+						<Label prefHeight="47.0" prefWidth="92.0"
+							text="Tareas Pendientes" textAlignment="CENTER"
+							textFill="#be1313" textOverrun="CLIP" wrapText="true">
+							<font>
+								<Font name="System Bold" size="15.0" />
+							</font>
+						</Label>
+						<Label fx:id="ptaskCourse" alignment="CENTER"
+							prefHeight="17.0" prefWidth="89.0" text="0"
+							textAlignment="CENTER" textFill="#be1313">
+							<font>
+								<Font name="System Bold" size="25.0" />
+							</font>
+						</Label>
+					</children>
+				</VBox>
+			</children>
+		</HBox>
+	</children>
+	<padding>
+		<Insets bottom="4.0" left="4.0" right="4.0" top="4.0" />
+	</padding>
+</VBox>

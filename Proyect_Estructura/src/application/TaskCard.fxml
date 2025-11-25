@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox fx:id="CTask" alignment="TOP_CENTER" prefHeight="100.0"
+	prefWidth="389.0"
+	style="-fx-border-color: #BE1313; -fx-border-width: 3; -fx-border-radius: 3;"
+	xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="application.TaskCardController">
+	<children>
+		<VBox prefHeight="96.0" prefWidth="281.0">
+			<children>
+				<Label fx:id="taksName" prefHeight="36.0" prefWidth="299.0"
+					text="Nombre Tarea" textFill="#be1313">
+					<font>
+						<Font name="System Bold" size="25.0" />
+					</font>
+					<padding>
+						<Insets left="20.0" />
+					</padding>
+				</Label>
+				<Label fx:id="date" prefHeight="30.0" prefWidth="271.0"
+					text="Fecha" textFill="#be1313">
+					<font>
+						<Font size="20.0" />
+					</font>
+					<padding>
+						<Insets left="20.0" />
+					</padding>
+				</Label>
+				<Label fx:id="status" prefHeight="36.0" prefWidth="299.0"
+					text="Entregada o pendiente" textFill="#be1313">
+					<font>
+						<Font size="20.0" />
+					</font>
+					<padding>
+						<Insets left="20.0" />
+					</padding>
+				</Label>
+			</children>
+		</VBox>
+		<Pane prefHeight="96.0" prefWidth="136.0">
+			<children>
+				<Label fx:id="rating" text="0.0" textFill="#be1313">
+					<font>
+						<Font name="System Bold" size="70.0" />
+					</font>
+				</Label>
+			</children>
+		</Pane>
+	</children>
+</HBox>

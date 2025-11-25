@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity"
+	minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0"
+	prefWidth="430.0" style="-fx-background-color: #2b2b2b;"
+	xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="application.CoursesController">
+	<children>
+		<VBox prefHeight="500.0" prefWidth="430.0">
+			<children>
+				<VBox prefHeight="155.0" prefWidth="400.0"
+					style="-fx-background-color: #BE1313; -fx-background-radius: 10;">
+					<VBox.margin>
+						<Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+					</VBox.margin>
+					<children>
+						<HBox>
+							<VBox.margin>
+								<Insets left="7.0" right="7.0" top="7.0" />
+							</VBox.margin>
+							<children>
+								<Label fx:id="nameCourse" prefHeight="25.0"
+									prefWidth="340.0" text="Nombre Curso">
+									<font>
+										<Font name="System Bold" size="25.0" />
+									</font>
+									<padding>
+										<Insets left="10.0" right="10.0" />
+									</padding>
+								</Label>
+								<Button fx:id="cconfig" mnemonicParsing="false"
+									prefHeight="36.0" prefWidth="44.0"
+									style="-fx-background-color: transparent; -fx-border-color: transparent;">
+									<graphic>
+										<Pane prefHeight="28.0" prefWidth="41.0">
+											<children>
+												<SVGPath
+													content="M101.59,14.7l8.82,8.82c2.32,2.32,2.32,6.12,0,8.44l-7.1,7.1c1.96,3.66,3.45,7.6,4.41,11.75h9.2 c3.28,0,5.97,2.69,5.97,5.97v12.47c0,3.28-2.69,5.97-5.97,5.97h-10.04c-1.23,4.06-2.99,7.9-5.2,11.42l6.51,6.51 c2.32,2.32,2.32,6.12,0,8.44l-8.82,8.82c-2.32,2.32-6.12,2.32-8.44,0l-7.1-7.1c-3.66,1.96-7.6,3.46-11.75,4.41v9.2 c0,3.28-2.69,5.97-5.97,5.97H53.63c-3.28,0-5.97-2.69-5.97-5.97v-10.04c-4.06-1.23-7.9-2.99-11.42-5.21l-6.51,6.51 c-2.32,2.32-6.12,2.32-8.44,0l-8.82-8.82c-2.32-2.32-2.32-6.12,0-8.44l7.1-7.1c-1.96-3.66-3.46-7.6-4.41-11.75h-9.2 C2.69,72.07,0,69.38,0,66.1V53.63c0-3.28,2.69-5.97,5.97-5.97h10.04c1.23-4.06,2.99-7.9,5.2-11.42l-6.51-6.51 c-2.32-2.32-2.32-6.12,0-8.44l8.82-8.82c2.32-2.32,6.12-2.32,8.44,0l7.1,7.1c3.66-1.96,7.6-3.46,11.75-4.41v-9.2 C50.81,2.69,53.5,0,56.78,0h12.47c3.28,0,5.97,2.69,5.97,5.97V16c4.06,1.23,7.9,2.99,11.42,5.2l6.51-6.51 C95.47,12.38,99.27,12.38,101.59,14.7L101.59,14.7L101.59,14.7z M61.44,33.39c15.49,0,28.04,12.56,28.04,28.04 c0,15.48-12.56,28.04-28.04,28.04c-15.49,0-28.04-12.56-28.04-28.04C33.4,45.95,45.95,33.39,61.44,33.39L61.44,33.39L61.44,33.39z M61.44,47.81c7.52,0,13.62,6.1,13.62,13.62c0,7.52-6.1,13.62-13.62,13.62c-7.52,0-13.62-6.1-13.62-13.62 C47.82,53.92,53.92,47.81,61.44,47.81L61.44,47.81L61.44,47.81z M61.44,26.56c19.26,0,34.88,15.62,34.88,34.88 c0,19.26-15.62,34.88-34.88,34.88c-19.26,0-34.88-15.62-34.88-34.88C26.56,42.18,42.18,26.56,61.44,26.56L61.44,26.56L61.44,26.56z"
+													fill="#2b2b2b" fillRule="EVEN_ODD" layoutX="-47.0"
+													layoutY="-46.0" scaleX="0.3" scaleY="0.3" />
+											</children>
+										</Pane>
+									</graphic>
+								</Button>
+							</children>
+						</HBox>
+						<HBox prefHeight="110.0" prefWidth="400.0">
+							<children>
+								<VBox prefHeight="114.0" prefWidth="261.0">
+									<children>
+										<HBox prefHeight="100.0" prefWidth="200.0">
+											<children>
+												<Label prefHeight="32.0" prefWidth="136.0"
+													text="No. Cortes:">
+													<font>
+														<Font name="System Bold" size="22.0" />
+													</font>
+												</Label>
+												<Label fx:id="cutoff" text="0">
+													<font>
+														<Font name="System Bold" size="22.0" />
+													</font>
+												</Label>
+											</children>
+										</HBox>
+										<HBox layoutX="10.0" layoutY="10.0" prefHeight="100.0"
+											prefWidth="200.0">
+											<children>
+												<Label prefHeight="34.0" prefWidth="210.0"
+													text="Tareas finalizadas:">
+													<font>
+														<Font name="System Bold" size="22.0" />
+													</font>
+												</Label>
+												<Label fx:id="taskC" text="0">
+													<font>
+														<Font name="System Bold" size="22.0" />
+													</font>
+												</Label>
+											</children>
+										</HBox>
+										<HBox layoutX="10.0" layoutY="10.0" prefHeight="100.0"
+											prefWidth="200.0">
+											<children>
+												<Label prefHeight="34.0" prefWidth="210.0"
+													text="Tareas pendientes:">
+													<font>
+														<Font name="System Bold" size="22.0" />
+													</font>
+													<HBox.margin>
+														<Insets />
+													</HBox.margin>
+												</Label>
+												<Label fx:id="taskP" contentDisplay="RIGHT" text="0">
+													<font>
+														<Font name="System Bold" size="22.0" />
+													</font>
+												</Label>
+											</children>
+										</HBox>
+									</children>
+									<HBox.margin>
+										<Insets bottom="10.0" left="15.0" right="8.0" top="8.0" />
+									</HBox.margin>
+								</VBox>
+								<AnchorPane prefHeight="114.0" prefWidth="151.0">
+									<children>
+										<Label fx:id="rating" alignment="CENTER" layoutX="14.0"
+											layoutY="-3.0" prefHeight="78.0" prefWidth="105.0" text="0.0"
+											AnchorPane.bottomAnchor="27.0" AnchorPane.leftAnchor="14.0"
+											AnchorPane.rightAnchor="26.0" AnchorPane.topAnchor="-3.0">
+											<font>
+												<Font name="System Bold" size="62.0" />
+											</font>
+										</Label>
+										<Label alignment="CENTER" layoutX="13.0" layoutY="74.0"
+											prefHeight="32.0" prefWidth="105.0" text="Progreso"
+											AnchorPane.bottomAnchor="8.0" AnchorPane.leftAnchor="13.0"
+											AnchorPane.rightAnchor="27.0" AnchorPane.topAnchor="74.0">
+											<font>
+												<Font name="System Bold" size="18.0" />
+											</font>
+											<padding>
+												<Insets bottom="5.0" />
+											</padding>
+										</Label>
+									</children>
+								</AnchorPane>
+							</children>
+							<VBox.margin>
+								<Insets top="5.0" />
+							</VBox.margin>
+						</HBox>
+					</children>
+				</VBox>
+				<ScrollPane hbarPolicy="NEVER" prefHeight="278.0"
+					prefWidth="400.0" style="-fx-background-color: transparent;"
+					stylesheets="@application.css" vbarPolicy="NEVER">
+					<VBox.margin>
+						<Insets bottom="15.0" left="15.0" right="15.0" />
+					</VBox.margin>
+					<content>
+						<FlowPane fx:id="tasks" alignment="TOP_CENTER"
+							prefHeight="274.0" prefWidth="401.0" rowValignment="TOP"
+							style="-fx-border-radius: 10; -fx-border-color: #BE1313; -fx-border-width: 4;" />
+					</content>
+				</ScrollPane>
+			</children>
+		</VBox>
+		<Label layoutX="38.0" layoutY="51.0" prefHeight="21.0"
+			prefWidth="65.0" text="Semestre:" AnchorPane.bottomAnchor="408.0"
+			AnchorPane.leftAnchor="38.0" AnchorPane.rightAnchor="327.0"
+			AnchorPane.topAnchor="51.0">
+			<font>
+				<Font size="15.0" />
+			</font>
+		</Label>
+		<Label fx:id="period" layoutX="109.0" layoutY="51.0"
+			prefHeight="21.0" prefWidth="112.0" text="Texto"
+			AnchorPane.bottomAnchor="408.0" AnchorPane.leftAnchor="109.0"
+			AnchorPane.rightAnchor="209.0" AnchorPane.topAnchor="51.0">
+			<font>
+				<Font size="15.0" />
+			</font>
+		</Label>
+	</children>
+</AnchorPane>

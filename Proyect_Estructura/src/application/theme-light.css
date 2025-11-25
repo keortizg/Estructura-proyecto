@@ -1,0 +1,15 @@
+.root {
+    -fx-base: #EFEFEF;
+    -fx-background-color: #EFEFEF;
+    -fx-text-fill: black;
+}
+
+:root {
+    --primary: #BE1313;
+}
+
+.accent {
+    -fx-background-color: var(--primary);
+    -fx-border-color: var(--primary);
+    -fx-text-fill: var(--primary);
+}
